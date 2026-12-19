@@ -38,11 +38,10 @@ int main(){
 
     std::cout << "-------------------------------- OUTPUTS --------------------------------\n";
 
-    std::cout << std::fixed << "Flight time (s): " << rocket.flightTime();
-    std::cout << std::fixed << "Burned fuel (kg): " << rocket.burnedFuel();
-    std::cout << std::fixed << "Remaining mass (kg): " << rocket.remainingMass();
-    std::cout << std::fixed << "Landing point, horizontal range (x): " << rocket.landingX();
-    std::cout << std::fixed << "Fuel energy consumed (J): " << rocket.fuelEnergy();
+    std::cout << std::fixed << "Flight time (s): " << rocket.flightTime() << std::endl;
+    std::cout << std::fixed << "Burned fuel (kg): " << rocket.burnedFuel() << std::endl;
+    std::cout << std::fixed << "Remaining mass (kg): " << rocket.remainingMass() << std::endl;
+    std::cout << std::fixed << "Landing point, horizontal range (x): " << rocket.landingX() << std::endl;
+    std::cout << std::fixed << "Fuel energy consumed (J): " << rocket.fuelEnergy() << std::endl;
     std::cout << "-------------------------------- Simulation has been ended. --------------------------------\n";
-
 }
