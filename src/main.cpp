@@ -11,19 +11,19 @@ int main(){
     std::cout << "-------------------------------- INPUTS --------------------------------\n";
 
     double v0;
-    std::cout << "enter a value for INITIAL VELOCITY: ";
+    std::cout << "enter a value for INITIAL VELOCITY (m/s): ";
     std::cin >> v0;
     double thetaDeg;
     std::cout << "enter a value for THETA DEGREE: ";
     std::cin >> thetaDeg;
     double m0;
-    std::cout << "enter a value for INITIAL MASS: ";
+    std::cout << "enter a value for INITIAL MASS (kg): ";
     std::cin >> m0;
     double alpha;
     std::cout << "enter a value for ALPHA (mass loss rate): ";
     std::cin >> alpha;
     double ve;
-    std::cout << "enter a value for EXHAUST OUTPUT VELOCITY: ";
+    std::cout << "enter a value for EXHAUST OUTPUT VELOCITY (m/s): ";
     std::cin >> ve;
 
     Rocket rocket(v0, thetaDeg, m0, alpha, ve);
