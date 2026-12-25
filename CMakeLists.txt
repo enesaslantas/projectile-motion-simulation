@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.20)
 
 project(
     simulation
-    VERSION 1.0.0
+    VERSION 2.0.0
     LANGUAGES CXX
 )
 
@@ -11,8 +11,8 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_executable(simulation
-                src/main.cpp
-                src/Rocket.cpp
-                )
-                
+    src/main.cpp
+    src/Rocket.cpp
+)
+
 target_include_directories(simulation PRIVATE include)
